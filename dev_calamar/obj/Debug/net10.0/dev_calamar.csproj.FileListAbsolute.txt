@@ -1,0 +1,15 @@
+C:\devs\Alfa\calamars\calamar_s\dev_calamar\bin\Debug\net10.0\dev_calamar.exe
+C:\devs\Alfa\calamars\calamar_s\dev_calamar\bin\Debug\net10.0\dev_calamar.deps.json
+C:\devs\Alfa\calamars\calamar_s\dev_calamar\bin\Debug\net10.0\dev_calamar.runtimeconfig.json
+C:\devs\Alfa\calamars\calamar_s\dev_calamar\bin\Debug\net10.0\dev_calamar.dll
+C:\devs\Alfa\calamars\calamar_s\dev_calamar\bin\Debug\net10.0\dev_calamar.pdb
+C:\devs\Alfa\calamars\calamar_s\dev_calamar\obj\Debug\net10.0\dev_calamar.GeneratedMSBuildEditorConfig.editorconfig
+C:\devs\Alfa\calamars\calamar_s\dev_calamar\obj\Debug\net10.0\dev_calamar.AssemblyInfoInputs.cache
+C:\devs\Alfa\calamars\calamar_s\dev_calamar\obj\Debug\net10.0\dev_calamar.AssemblyInfo.cs
+C:\devs\Alfa\calamars\calamar_s\dev_calamar\obj\Debug\net10.0\dev_calamar.csproj.CoreCompileInputs.cache
+C:\devs\Alfa\calamars\calamar_s\dev_calamar\obj\Debug\net10.0\dev_calamar.sourcelink.json
+C:\devs\Alfa\calamars\calamar_s\dev_calamar\obj\Debug\net10.0\dev_calamar.dll
+C:\devs\Alfa\calamars\calamar_s\dev_calamar\obj\Debug\net10.0\refint\dev_calamar.dll
+C:\devs\Alfa\calamars\calamar_s\dev_calamar\obj\Debug\net10.0\dev_calamar.pdb
+C:\devs\Alfa\calamars\calamar_s\dev_calamar\obj\Debug\net10.0\dev_calamar.genruntimeconfig.cache
+C:\devs\Alfa\calamars\calamar_s\dev_calamar\obj\Debug\net10.0\ref\dev_calamar.dll
